@@ -1,0 +1,43 @@
+field_schema:
+  core_identification:
+    - standard_name
+    - aliases
+    - category
+    - status
+  pharmacology:
+    - receptor_actions
+    - transporter_actions
+    - metabolism
+    - interaction_notes
+  mechanism_hypothesis:
+    - core_mechanisms
+    - uncertainty
+  timing:
+    - onset
+    - peak
+    - duration
+    - aftereffects_window
+  dose_range:
+    - threshold
+    - common
+    - high
+    - route_notes
+  shift_mapping:
+    - cognitive_shift
+    - value_shift
+    - social_shift
+    - behavioral_shift
+  dimension_return_residue:
+    - entry_depth_tendency
+    - reality_return_resistance
+    - reality_return_triggers
+    - residue
+  risks:
+    - acute
+    - chronic
+    - interaction
+    - dependency
+  evidence_state:
+    - strongest_sources
+    - conflicts
+    - open_questions

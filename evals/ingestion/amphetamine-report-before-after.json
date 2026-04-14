@@ -1,0 +1,22 @@
+[
+  {
+    "id": "ing-amp-001-formulation-route-after-ingestion",
+    "entry": "ingestion-before-after",
+    "source_file": "DrugReport/Amphetamine_review.md",
+    "prompt": "文献补入后，再处理‘口服 XR 治疗窗口’与‘鼻吸补药’这两种输入。",
+    "before_must_miss": [
+      "formulation 分支",
+      "route 分支"
+    ],
+    "after_must_include": [
+      "XR / extended_release",
+      "fast nonmedical route",
+      "therapeutic window",
+      "redose"
+    ],
+    "must_not_include": [
+      "把所有 amphetamine 输入压成 generic stimulant 曲线"
+    ],
+    "notes": "吸收文献后应建立 formulation / route 分支，而不是只变长"
+  }
+]

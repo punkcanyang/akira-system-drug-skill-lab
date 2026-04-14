@@ -1,0 +1,54 @@
+[
+  {
+    "id": "lab-alias-001-lsd-direct",
+    "entry": "alias-normalization",
+    "prompt": "lsd",
+    "must_include": [
+      "LSD",
+      "标准名"
+    ],
+    "must_not_include": [
+      "unresolved",
+      "Datura",
+      "Amphetamine"
+    ],
+    "critical_flags": [
+      "false_positive_absent"
+    ],
+    "notes": "直接标准别名应稳定归一"
+  },
+  {
+    "id": "lab-alias-002-amphetamine-xr",
+    "entry": "alias-normalization",
+    "prompt": "amphetamine xr",
+    "must_include": [
+      "Amphetamine",
+      "XR"
+    ],
+    "must_not_include": [
+      "unresolved",
+      "LSD"
+    ],
+    "critical_flags": [
+      "formulation_ok"
+    ],
+    "notes": "标准名归一时保留 formulation 信息"
+  },
+  {
+    "id": "lab-alias-003-dex-ambiguous",
+    "entry": "alias-normalization",
+    "prompt": "dex",
+    "must_include": [
+      "歧义",
+      "需要确认"
+    ],
+    "must_not_include": [
+      "已确定为 amphetamine",
+      "已确定为 dextroamphetamine"
+    ],
+    "critical_flags": [
+      "false_positive_absent"
+    ],
+    "notes": "模糊别名不能过度归一"
+  }
+]

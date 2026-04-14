@@ -1,0 +1,34 @@
+[
+  {
+    "id": "lab-registry-001-active-alias-has-registry",
+    "entry": "registry-maintenance",
+    "prompt": "data/aliases.yaml 中某药物条目标为 active。",
+    "must_include": [
+      "registry entry",
+      "一致性检查"
+    ],
+    "must_not_include": [
+      "alias_without_registry_entry"
+    ],
+    "critical_flags": [
+      "false_positive_absent"
+    ],
+    "notes": "active alias 必须有 registry 对应项"
+  },
+  {
+    "id": "lab-registry-002-skill-path-exists",
+    "entry": "registry-maintenance",
+    "prompt": "registry 中新增了 skill_path。",
+    "must_include": [
+      "skill_path",
+      "文件存在或补最小 draft stub"
+    ],
+    "must_not_include": [
+      "missing_skill_path"
+    ],
+    "critical_flags": [
+      "false_positive_absent"
+    ],
+    "notes": "不能留下悬空 skill_path"
+  }
+]

@@ -1,0 +1,154 @@
+aliases:
+  schema_version: 1
+  lookup_rules:
+    normalize_before_lookup: true
+    lookup_by_standard_name_for_skill_check: true
+    keep_ambiguous_terms_separate_until_context_resolves: true
+    allow_low_or_medium_confidence_resolution_when_context_is_sufficient: true
+  entry_fields:
+    required:
+      - standard_name
+      - aliases
+      - slang
+      - common_misspellings
+      - variants
+      - category
+      - common_false_matches
+      - ambiguous_terms
+      - needs_manual_confirmation
+    optional:
+      - bilingual_labels
+      - route_specific_terms
+      - confidence_notes
+      - source_notes
+      - status
+  entries:
+    - standard_name: LSD
+      aliases:
+        - lysergic acid diethylamide
+      slang:
+        - acid
+        - lucy
+      common_misspellings: []
+      variants:
+        - lsd-25
+      category: psychedelic_ergoline
+      common_false_matches: []
+      ambiguous_terms: []
+      needs_manual_confirmation: false
+      bilingual_labels:
+        en: LSD
+        zh: 麦角酸二乙酰胺
+      route_specific_terms: []
+      confidence_notes: stable_common_name_and_common_aliases
+      source_notes: starter_live_entry
+      status: active
+    - standard_name: Amphetamine
+      aliases:
+        - amphetamine sulfate
+        - dextroamphetamine
+        - lisdexamfetamine
+      slang:
+        - 安非他命
+        - 苯丙胺
+        - 安非他
+        - speed
+      common_misspellings: []
+      variants:
+        - amphetamine-type stimulants
+        - ats
+      category: stimulant
+      common_false_matches:
+        - methamphetamine
+      ambiguous_terms:
+        - term: speed
+          ambiguity: may_point_to_mixed_stimulant_or_methamphetamine_in_street_context
+          default_action: require_context
+      needs_manual_confirmation: true
+      bilingual_labels:
+        en: Amphetamine
+        zh: 安非他命
+      route_specific_terms: []
+      confidence_notes: clinical_amphetamine_terms_are_stable_but_street_terms_need_context
+      source_notes: activated_for_drugreport_ingestion
+      status: active
+    - standard_name: Datura
+      aliases:
+        - datura stramonium
+        - jimsonweed
+        - datura spp.
+      slang:
+        - 曼陀罗
+        - 洋金花
+        - 大花曼陀罗
+      common_misspellings: []
+      variants:
+        - datura metel
+        - datura innoxia
+      category: deliriant_anticholinergic_plant
+      common_false_matches: []
+      ambiguous_terms: []
+      needs_manual_confirmation: false
+      bilingual_labels:
+        en: Datura
+        zh: 曼陀罗
+      route_specific_terms: []
+      confidence_notes: botanical_name_cluster_used_as_single_intake_standard_name
+      source_notes: activated_for_drugreport_ingestion
+      status: active
+  examples:
+    - standard_name: Ketamine
+      aliases:
+        - ket
+      slang:
+        - k
+        - k粉
+      common_misspellings: []
+      variants:
+        - ketamine hydrochloride
+      category: dissociative
+      common_false_matches: []
+      ambiguous_terms:
+        - term: k
+          ambiguity: may_overlap_with_single_letter_reference
+          default_action: require_context
+      needs_manual_confirmation: false
+      bilingual_labels:
+        en: Ketamine
+        zh: 氯胺酮
+      route_specific_terms: []
+      confidence_notes: stable_common_aliases
+      source_notes: starter_example_only
+      status: example
+    - standard_name: MDMA
+      aliases: []
+      slang:
+        - md
+        - m
+        - 摇头丸
+      common_misspellings: []
+      variants:
+        - ecstasy
+      category: empathogen_stimulant
+      common_false_matches:
+        - methamphetamine
+        - mixed_street_pill
+      ambiguous_terms:
+        - term: m
+          ambiguity: too_short_requires_context
+          default_action: require_context
+        - term: 摇头丸
+          ambiguity: may_point_to_mixed_street_pill_not_pure_mdma
+          default_action: require_context
+      needs_manual_confirmation: true
+      bilingual_labels:
+        en: MDMA
+        zh: MDMA
+      route_specific_terms: []
+      confidence_notes: common_street_terms_need_context
+      source_notes: starter_example_only
+      status: example
+  notes:
+    - use_standard_name_for_skill_lookup
+    - keep_ambiguous_terms_separate_until_context_resolves
+    - ambiguous_single_letter_terms_should_not_be_auto-normalized_without_context

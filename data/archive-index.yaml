@@ -1,0 +1,299 @@
+archive_index:
+  schema_version: 1
+  required_fields:
+    - archive_id
+    - drug_name
+    - source_type
+    - evidence_level
+    - topic
+    - confidence
+    - ambiguity
+    - date_or_context
+    - mapped_fields
+    - archive_reason
+    - summary
+    - status
+  optional_fields:
+    - canonical_term_hit
+    - original_term
+    - route
+    - phase
+    - conflict_with
+    - related_skill
+    - residue_related
+    - needs_manual_review
+    - source_ref
+    - notes
+  statuses:
+    - archived
+    - hold_reference
+    - conflict_reference
+    - superseded
+  entries:
+    - archive_id: lsd-drugreport-2026-04-10-01
+      drug_name: LSD
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: overdose_case_and_impact
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - risk_and_boundary
+        - acute_risk
+        - after_effect
+      archive_reason: retained_as_boundary_case_after_source_verification
+      summary: 本地研究报告，主题为 LSD 过量案例与影响；原始 case report 已核验，并以 boundary-case 形式补入 AKIRA-LSD risk evidence，不直接作为治疗性 evidence。
+      status: archived
+      related_skill: AKIRA-LSD
+      needs_manual_review: false
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/LSD 过量案例研究与影响.md
+      notes: source_verified_boundary_reference_not_core_treatment_integration
+    - archive_id: lsd-drugreport-2026-04-10-02
+      drug_name: LSD
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: dmn_and_ego_dissolution
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - network_effects
+        - dimension_shift
+        - cognitive_shift
+      archive_reason: source_level_points_integrated_into_core_evidence
+      summary: 本地研究报告，主题为 LSD、DMN 与自我消融的神经机制；其中可核验部分已整合进 AKIRA-LSD 的 mechanism/subjective evidence。
+      status: superseded
+      related_skill: AKIRA-LSD
+      needs_manual_review: false
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/LSD、DMN与自我消融的神经机制.md
+      notes: integrated_via_source_verification_bundle_1
+    - archive_id: lsd-drugreport-2026-04-10-03
+      drug_name: LSD
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: hallucination_and_generative_art_mapping
+      confidence: medium
+      ambiguity: medium
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - cognitive_shift
+        - symbolic_density
+        - archive_candidate
+      archive_reason: retained_as_explanatory_archive_material
+      summary: 本地研究报告，主题为 LSD 幻觉与生成艺术映射；主要保留为解释层与 archive 材料，不进入核心药理 evidence。
+      status: archived
+      related_skill: AKIRA-LSD
+      needs_manual_review: false
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/LSD幻觉与生成艺术的神经映射.md
+      notes: archive_explanatory_layer_not_core_evidence
+    - archive_id: lsd-drugreport-2026-04-10-04
+      drug_name: LSD
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: microdose_cognitive_performance
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - low_dose_state_dependence
+        - cognitive_shift
+        - risk_and_boundary
+      archive_reason: source_level_points_integrated_into_core_evidence
+      summary: 本地研究报告，主题为 LSD 微剂量与认知效能；其中可核验部分已整合进 AKIRA-LSD 的 subjective/risk evidence。
+      status: superseded
+      related_skill: AKIRA-LSD
+      needs_manual_review: false
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/LSD微剂量认知效能评估.md
+      notes: integrated_via_source_verification_bundle_2
+    - archive_id: lsd-drugreport-2026-04-10-05
+      drug_name: LSD
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: temporal_distortion_and_neurophilosophy
+      confidence: medium
+      ambiguity: medium
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - temporal_experience
+        - dimension_shift
+        - archive_candidate
+      archive_reason: source_level_points_partially_integrated_with_explanatory_remainder_archived
+      summary: 本地研究报告，主题为 LSD 时间感异常与神经哲学解构；其中时间/interval 相关可核验部分已整合，哲学解释部分保留在 references 层。
+      status: superseded
+      related_skill: AKIRA-LSD
+      needs_manual_review: false
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/LSD时间感知异常的神经哲学解构.md
+      notes: integrated_via_source_verification_bundle_3
+    - archive_id: lsd-drugreport-2026-04-10-06
+      drug_name: LSD
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: weaponization_and_social_control
+      confidence: medium
+      ambiguity: medium
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - social_consequence_risk
+        - misuse_context
+        - historical_context
+      archive_reason: retained_as_historical_social_context_material
+      summary: 本地研究报告，主题为 MKUltra、LSD 武器化与社会失控；作为历史社会背景材料保留，不进入核心药理 evidence。
+      status: archived
+      related_skill: AKIRA-LSD
+      needs_manual_review: false
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/MKUltra：LSD武器化与社会失控.md
+      notes: archived_as_social_historical_context
+    - archive_id: amphetamine-drugreport-2026-04-10-01
+      drug_name: Amphetamine
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: clinical_pharmacology_review
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - pharmacology
+        - clinical_use
+        - risk_and_boundary
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为安非他命临床药理学综述，待决定是否建立 AKIRA-Amphetamine。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/安非他命临床药理学综述.md
+    - archive_id: amphetamine-drugreport-2026-04-10-02
+      drug_name: Amphetamine
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: psychiatric_applications_review
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - clinical_use
+        - value_shift
+        - risk_and_boundary
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为安非他命精神医学应用综述，先挂起。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/安非他命精神医学应用综述.md
+    - archive_id: amphetamine-drugreport-2026-04-10-03
+      drug_name: Amphetamine
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: pharmacology_research_review
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - pharmacology
+        - neurotransmitter_directions
+        - risk_and_boundary
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为安非他命药理学研究综述，先挂起。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/安非他命药理学研究综述.md
+    - archive_id: amphetamine-drugreport-2026-04-10-04
+      drug_name: Amphetamine
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: pharmacology_clinical_behavioral_effects
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - behavioral_shift
+        - clinical_use
+        - risk_and_boundary
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为安非他命临床应用与行为效应，先挂起。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/安非他命药理学综述：临床应用与行为效应.md
+    - archive_id: amphetamine-drugreport-2026-04-10-05
+      drug_name: Amphetamine
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: pharmacology_clinical_cultural_review
+      confidence: medium
+      ambiguity: medium
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - pharmacology
+        - social_shift
+        - historical_context
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为安非他命药理、临床与文化综述，先挂起。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/安非他命：药理、临床与文化综述.md
+    - archive_id: datura-drugreport-2026-04-10-01
+      drug_name: Datura
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: abuse_report_generation
+      confidence: medium
+      ambiguity: medium
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - misuse_context
+        - risk_and_boundary
+        - archive_candidate
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为曼陀罗滥用研究报告，先挂起。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/曼陀罗滥用研究报告生成.md
+    - archive_id: datura-drugreport-2026-04-10-02
+      drug_name: Datura
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: history_folklore_occult
+      confidence: medium
+      ambiguity: medium
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - historical_context
+        - archive_candidate
+        - social_shift
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为曼陀罗历史、民俗、神秘学，偏文化材料，先挂起。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/曼陀罗花研究：历史、民俗、神秘学.md
+    - archive_id: datura-drugreport-2026-04-10-03
+      drug_name: Datura
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: pharmacology_toxicology_review
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - pharmacology
+        - toxicology
+        - risk_and_boundary
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为曼陀罗药理毒理学综述，待决定是否建立 AKIRA-Datura。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/曼陀罗药理毒理学综述.md
+    - archive_id: datura-drugreport-2026-04-10-04
+      drug_name: Datura
+      source_type: obsidian_local_report
+      evidence_level: hold_local_secondary_unverified
+      topic: deep_pharmacology_toxicology_review
+      confidence: medium
+      ambiguity: low
+      date_or_context: 2026-04-10_drugreport_incoming
+      mapped_fields:
+        - pharmacology
+        - toxicology
+        - risk_and_boundary
+      archive_reason: no_existing_skill_and_local_report_not_yet_verified
+      summary: 本地研究报告，主题为曼陀罗药理毒理深度综述，先挂起。
+      status: hold_reference
+      needs_manual_review: true
+      source_ref: ~/.hermes/obsidian/Hermes Vault/DrugReport/incoming/曼陀罗药理毒理深度综述.md

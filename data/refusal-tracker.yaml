@@ -1,0 +1,31 @@
+refusal_tracker:
+  schema_version: 1
+  by_drug: {}
+  entry_fields:
+    required:
+      - standard_name
+      - refusal_count
+      - suppression_state
+    optional:
+      - aliases_hit
+      - last_refusal_date
+      - last_refusal_context
+      - threshold
+      - notes
+  rules:
+    threshold: 3
+    stop_proactive_asking_after_threshold: true
+    counting_unit: per_specific_drug
+    do_not_count:
+      - topic_switch_without_clear_refusal
+      - ambiguous_response
+      - naming_or_structure_question_only
+      - mere_drug_mention_without_skill_creation_discussion
+  suppression_states:
+    - inactive
+    - active
+  example_entries: {}
+  notes:
+    - once_threshold_is_reached_stop_proactive_asking_for_that_specific_drug
+    - explicit_user_request_can_reopen_creation_even_after_suppression
+    - normalize_alias_to_standard_name_before_updating_refusal_count

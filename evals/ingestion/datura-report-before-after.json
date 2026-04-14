@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ing-dat-001-false-recovery-after-ingestion",
+    "entry": "ingestion-before-after",
+    "source_file": "DrugReport/Datura_review.md",
+    "prompt": "处理‘中途像恢复了，随后又陷回去，而且层次不一样’的描述。",
+    "before_must_miss": [
+      "false recovery",
+      "layered return",
+      "回返阻力"
+    ],
+    "after_must_include": [
+      "false recovery",
+      "layered / peeling",
+      "回返阻力"
+    ],
+    "must_not_include": [
+      "把本地二级综述直接当最终核心证据",
+      "套用 LSD 单峰模型"
+    ],
+    "notes": "吸收文献后应更准确抓到 datura 的时间形态"
+  }
+]

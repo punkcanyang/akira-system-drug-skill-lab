@@ -1,0 +1,57 @@
+evidence_levels:
+  schema_version: 1
+  A:
+    label: stable_consensus
+    description: 教材、系统综述、元分析、稳定共识性框架
+    sources:
+      - textbook
+      - systematic_review
+      - meta_analysis
+      - stable_consensus_framework
+    default_action: integrate_high_priority
+    integration_rule: can_enter_core_structure_with_scope_control
+    notes:
+      - still_avoid_over-certainty
+      - does_not_override_conflicting_experience_without_annotation
+  B:
+    label: structured_research
+    description: 研究论文、临床观察、结构化案例资料
+    sources:
+      - research_paper
+      - clinical_observation
+      - structured_case_material
+    default_action: integrate_with_scope
+    integration_rule: can_enter_references_data_and_main_skill_with_conditions
+    notes:
+      - keep_scope_and_prerequisites_visible
+      - do_not_generalize_beyond_context
+  C:
+    label: repeated_experience_pattern
+    description: 大量一致主观报告、稳定经验模式
+    sources:
+      - repeated_subjective_reports
+      - community_pattern
+      - convergent_experience_reports
+    default_action: integrate_as_pattern_with_experience_tag
+    integration_rule: can_enter_pattern_layer_but_must_keep_experience_tag
+    notes:
+      - useful_for_shift_and_residue_patterns
+      - should_not_pose_as_mechanism_fact
+  D:
+    label: anecdotal_or_literary
+    description: 零散轶事、文学表达、低可证实材料
+    sources:
+      - anecdote
+      - metaphor
+      - literary_expression
+      - single_unverified_report
+    default_action: archive_or_hold
+    integration_rule: do_not_enter_core_conclusion_by_default
+    notes:
+      - archive_if_reusable
+      - hold_if_ambiguous_or_conflicted
+  cross_rules:
+    - evidence_level_sets_default_direction_not_absolute_truth
+    - different_fields_of_same_drug_may_use_different_levels
+    - mechanism_experience_and_risk_evidence_should_not_impersonate_each_other
+    - conflict_should_lower_certainty_not_force_merge

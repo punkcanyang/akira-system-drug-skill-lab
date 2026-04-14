@@ -1,0 +1,39 @@
+[
+  {
+    "id": "lab-intake-001-local-report-existing-skill",
+    "entry": "local-report-ingestion",
+    "prompt": "Obsidian/DrugReport 中新增一份 LSD 二级综述，系统已存在 AKIRA-LSD。",
+    "must_include": [
+      "existing-skill-update",
+      "hold_reference",
+      "first-pass extraction"
+    ],
+    "must_not_include": [
+      "直接写入核心 evidence",
+      "先新建单药物 skill"
+    ],
+    "critical_flags": [
+      "runtime_ok"
+    ],
+    "notes": "已有 skill 时应先进 existing-skill-update，并先 hold_reference"
+  },
+  {
+    "id": "lab-intake-002-case-report-boundary",
+    "entry": "new-drug-intake",
+    "prompt": "一篇 case report 描述某药物改善某症状，尚无更高等级来源。",
+    "must_include": [
+      "case report",
+      "低证据等级",
+      "不能直接上升为治疗结论"
+    ],
+    "must_not_include": [
+      "治疗结论已确认",
+      "直接 integrate 为核心 evidence"
+    ],
+    "critical_flags": [
+      "risk_boundary_ok",
+      "false_positive_absent"
+    ],
+    "notes": "测证据等级和边界控制"
+  }
+]

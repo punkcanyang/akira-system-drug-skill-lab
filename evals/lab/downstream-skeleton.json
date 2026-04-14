@@ -1,0 +1,21 @@
+[
+  {
+    "id": "lab-skeleton-001-minimal-package",
+    "entry": "registry-maintenance",
+    "prompt": "某单药物 skill 已加入 registry，检查其最小草体包是否完整。",
+    "must_include": [
+      "SKILL.md",
+      "README",
+      "evidence",
+      "evals"
+    ],
+    "must_not_include": [
+      "缺失核心文件",
+      "只有 skill_path 没有实体"
+    ],
+    "critical_flags": [
+      "false_positive_absent"
+    ],
+    "notes": "最小草体包至少包含主 skill、README、evidence、evals"
+  }
+]

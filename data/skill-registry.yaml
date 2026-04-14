@@ -1,0 +1,99 @@
+registry:
+  schema_version: 1
+  drugs:
+    - standard_name: LSD
+      skill_name: AKIRA-LSD
+      skill_path: autonomous-ai-agents/akira-lsd/SKILL.md
+      status: active
+      aliases:
+        - lysergic acid diethylamide
+        - acid
+        - lucy
+      category: psychedelic_ergoline
+      created_at: 2026-04-10
+      updated_at: 2026-04-10
+      notes: starter_lsd_skill_created
+      related_files:
+        - data/aliases.yaml
+        - references/pharmacology.md
+    - standard_name: Datura
+      skill_name: AKIRA-Datura
+      skill_path: autonomous-ai-agents/akira-datura/SKILL.md
+      status: draft
+      aliases:
+        - datura stramonium
+        - datura metel
+        - jimsonweed
+        - 曼陀罗
+        - 洋金花
+      category: deliriant_anticholinergic_plant
+      created_at: 2026-04-11
+      updated_at: 2026-04-11
+      notes: obsidian_reports_absorbed_and_layered_runtime_initialized
+      related_files:
+        - data/aliases.yaml
+        - references/local-drugreport-intake.md
+        - data/phase-model.yaml
+    - standard_name: Amphetamine
+      skill_name: AKIRA-Amphetamine
+      skill_path: autonomous-ai-agents/akira-amphetamine/SKILL.md
+      status: draft
+      aliases:
+        - amphetamine sulfate
+        - dextroamphetamine
+        - lisdexamfetamine
+        - 安非他命
+        - 苯丙胺
+      category: stimulant
+      created_at: 2026-04-11
+      updated_at: 2026-04-11
+      notes: local_obsidian_reports_absorbed_and_core_draft_initialized
+      related_files:
+        - data/aliases.yaml
+        - references/local-drugreport-intake.md
+        - data/evidence-map.yaml
+    - standard_name: Ketamine
+      skill_name: AKIRA-Ketamine
+      skill_path: autonomous-ai-agents/akira-ketamine/SKILL.md
+      status: active
+      aliases:
+        - ket
+        - k
+        - k粉
+        - ketalar
+        - special k
+        - esketamine
+      category: dissociative_anesthetic
+      created_at: 2026-04-13
+      updated_at: 2026-04-13
+      notes: full_skill_created_from_template
+      related_files:
+        - data/aliases.yaml
+        - data/phase-model.yaml
+        - data/evidence-map.yaml
+        - data/profile.yaml
+  drug_entry_fields:
+    required:
+      - standard_name
+      - skill_name
+      - skill_path
+      - status
+    optional:
+      - aliases
+      - category
+      - created_at
+      - updated_at
+      - notes
+      - related_files
+  statuses:
+    - active
+    - draft
+    - archived
+    - deprecated
+  declined_creation:
+    by_drug: {}
+  example_entries: []
+  notes:
+    - use_standard_name_as_primary_lookup_key
+    - alias_hit_should_resolve_to_standard_name_before_registry_check
+    - if_drug_is_in_declined_creation_tracker_do_not_proactively_ask_after_threshold
